@@ -1,0 +1,19 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Dependencies and builds (for when the project grows)
+node_modules/
+dist/
+build/
+.next/
+
+# Environment and secrets: never commit these
+.env
+.env.*
+*.pem
